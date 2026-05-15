@@ -22,6 +22,7 @@ Capture screenshots on the dedicated simulator lane:
 - Answered history.
 - Reflection sheet.
 - Plus paywall or Settings Plus page.
+- Daily reminder settings.
 - Data controls in Settings.
 
 ## App Store Prep Notes
@@ -45,7 +46,8 @@ Latest candidate set captured 2026-05-15 at 1320 x 2868:
 - `screenshots/app-store/iphone-6.9/06-entry-detail-answered-note.png`
 - `screenshots/app-store/iphone-6.9/07-reflection-sheet.png`
 - `screenshots/app-store/iphone-6.9/08-plus-paywall.png`
-- `screenshots/app-store/iphone-6.9/09-settings-data-controls.png`
+- `screenshots/app-store/iphone-6.9/09-settings-reminders.png`
+- `screenshots/app-store/iphone-6.9/10-settings-data-controls.png`
 
 The current paywall screenshot is a pre-account candidate. Recapture final
 App Store screenshots after App Store Connect subscription products are live so

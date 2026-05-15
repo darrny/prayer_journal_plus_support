@@ -15,11 +15,15 @@ Prayer Journal Plus uses a Generous Core model.
 - Unlimited answered-prayer entries.
 - Browse Today, Requests, and Answered.
 - Save Scripture prompts to the journal.
+- Optional daily local prayer reminders.
 - Three guided reflections.
 
 ## Plus
 
 Plus unlocks unlimited guided reflections.
+
+Daily reminder notifications stay free. They are an optional habit-support
+control, not a subscription entitlement.
 
 ## Local StoreKit Products
 

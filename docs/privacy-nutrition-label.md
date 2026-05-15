@@ -12,7 +12,8 @@ Use this as a draft when completing App Store Connect App Privacy answers.
 Current answer: data not collected.
 
 Reason: the current version stores journal content locally and does not send it
-to a backend, analytics service, ads SDK, AI API, or Bible API.
+to a backend, analytics service, ads SDK, AI API, Bible API, or remote push
+notification service.
 
 ## Tracking
 
@@ -34,5 +35,6 @@ payment card information.
 - Crash reporting SDK.
 - Paid AI/API calls.
 - Bible API calls.
+- Remote push notifications or server-side reminder scheduling.
 - Sharing, groups, or social features.
 - Customer support forms that collect contact information.

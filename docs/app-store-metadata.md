@@ -29,6 +29,9 @@ happened, and revisit your recent prayer life without a noisy social feed.
 Guided reflections help turn an entry into a short prayer or reflection using
 local templates. Manual prayer journaling remains free and unlimited.
 
+Optional daily reminders can gently bring you back to prayer. They are local
+notifications and do not require Plus.
+
 The current app is local-first: no account, no social feed, no analytics, no
 ads, and no paid AI/API calls.
 

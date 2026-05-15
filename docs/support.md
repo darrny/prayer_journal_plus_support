@@ -22,6 +22,11 @@ send entries to a paid AI service.
 
 No. The current version bundles a small set of World English Bible passages.
 
+### Are prayer reminders required or paid?
+
+No. Daily prayer reminders are optional local notifications. They are free and
+can be turned off in Settings.
+
 ### How do I export or delete my data?
 
 Open Settings, then use the Data Controls section to export readable text,

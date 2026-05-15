@@ -14,7 +14,8 @@ Prayer Journal Plus is designed as a private, local-first prayer journal.
 The current version does not collect personal data from the app.
 
 Prayer requests, gratitude notes, people, answered-prayer notes, saved
-reflections, and app preferences are stored locally on your device.
+reflections, reminder preferences, and app preferences are stored locally on
+your device.
 
 ## Tracking And Analytics
 
@@ -37,6 +38,13 @@ sent to a paid AI service in the current version.
 The app includes a small bundled set of World English Bible passages for the
 Today companion card. The app does not make Bible API requests in the current
 version.
+
+## Reminders
+
+Daily prayer reminders are optional local notifications. The app asks for
+notification permission only if you turn reminders on in Settings. The current
+version does not use remote push notification services or send reminder times to
+a server.
 
 ## Pastoral And Crisis Care
 
